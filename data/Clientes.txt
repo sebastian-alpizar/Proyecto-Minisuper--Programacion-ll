@@ -1,0 +1,24 @@
+Cedula: 444
+CantidadCompras: 6,
+
+Cedula: 666
+CantidadCompras: 5,
+
+Cedula: 111
+CantidadCompras: 4,
+
+Cedula: 777
+CantidadCompras: 4,
+
+Cedula: 333
+CantidadCompras: 3,
+
+Cedula: 222
+CantidadCompras: 2,
+
+Cedula: 555
+CantidadCompras: 2,
+
+Cedula: 888
+CantidadCompras: 1,
+

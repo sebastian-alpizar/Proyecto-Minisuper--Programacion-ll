@@ -1,0 +1,107 @@
+Categoria: 2
+Codigo: t87
+NombreComercial: DeliPan
+Descripcion: Pan integral
+PrecioCosto: 50
+EnExistencia: 20
+Limite: 10
+FechaIngreso: 15/3/2024
+FechaVencimiento: 1/5/2023
+Nacional: 1
+Peso: 0.5
+NombreDeEmpresa: Panificadora La Moderna,
+
+Categoria: 1
+Codigo: abc123
+NombreComercial: Arroz Blanco
+Descripcion: Arroz de grano largo
+PrecioCosto: 25.5
+EnExistencia: 20
+Limite: 15
+FechaIngreso: 10/6/2023
+EnConserva: 0,
+
+Categoria: 3
+Codigo: mm8
+NombreComercial: Salchichas Frescas
+Descripcion: Salchichas de cerdo
+PrecioCosto: 150
+EnExistencia: 20
+Limite: 5
+FechaIngreso: 5/9/2024
+FechaVencimiento: 10/9/2024
+Nacional: 1
+Peso: 0.2
+Marca: Carnes San Jose
+EmpaqueConTripa: 1
+NombreDelAnimal: Cerdo
+ParteDelAnimal: Mezcla,
+
+Categoria: 2
+Codigo: kl90
+NombreComercial: Aceite de Oliva Extra Virgen
+Descripcion: Aceite de oliva prensado en frio
+PrecioCosto: 120
+EnExistencia: 20
+Limite: 5
+FechaIngreso: 20/7/2023
+FechaVencimiento: 20/7/2025
+Nacional: 0
+Peso: 1
+NombreDeEmpresa: Aceitunas Del Sol,
+
+Categoria: 1
+Codigo: xyz789
+NombreComercial: Sardinas en Lata
+Descripcion: Sardinas en aceite de girasol
+PrecioCosto: 35.75
+EnExistencia: 20
+Limite: 10
+FechaIngreso: 3/11/2023
+EnConserva: 1,
+
+Categoria: 3
+Codigo: opq12
+NombreComercial: Jamon Serrano
+Descripcion: Jamon curado espaniol
+PrecioCosto: 380
+EnExistencia: 20
+Limite: 4
+FechaIngreso: 12/8/2024
+FechaVencimiento: 12/10/2024
+Nacional: 0
+Peso: 0.8
+Marca: Montesano
+EmpaqueConTripa: 0
+NombreDelAnimal: Cerdo
+ParteDelAnimal: Pata,
+
+Categoria: 2
+Codigo: fgh456
+NombreComercial: Leche Entera
+Descripcion: Leche de vaca pasteurizada
+PrecioCosto: 45
+EnExistencia: 20
+Limite: 20
+FechaIngreso: 7/5/2023
+FechaVencimiento: 14/5/2024
+Nacional: 1
+Peso: 1.5
+NombreDeEmpresa: Lacteos Santa Clara,
+
+Categoria: 3
+Codigo: oo56
+NombreComercial: Embutidos Chepe
+Descripcion: Carnes Frescas
+PrecioCosto: 4.5
+EnExistencia: 20
+Limite: 2
+FechaIngreso: 2/4/2022
+FechaVencimiento: 10/3/2022
+Nacional: 1
+Peso: 2.3
+Marca: El carnicero
+EmpaqueConTripa: 1
+NombreDelAnimal: Burro
+ParteDelAnimal: Orejas,
+

@@ -1,0 +1,60 @@
+# =========================
+# Build / Compilación
+# =========================
+build/
+output/
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.tlog
+*.log
+
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.vcxproj.FileListAbsolute.txt
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+*.code-workspace
+
+# =========================
+# Temporales / Autosave
+# =========================
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# =========================
+# Archivos generados
+# =========================
+*.enc
+*.recipe
+*.lastbuildstate
+
+# =========================
+# Sistema operativo
+# =========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# =========================
+# Opcional: datos locales
+# (si NO quieres versionarlos)
+# =========================
+# data/
+# *.txt

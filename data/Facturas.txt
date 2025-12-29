@@ -1,0 +1,103 @@
+Numero: rrt56
+Cedula: 111
+Codigo: fgh456
+Porcentaje: 0.2
+Precio: 45
+Cantidad: 1,$
+
+Numero: ss32
+Cedula: 222
+Codigo: kl90
+Porcentaje: 0.2
+Precio: 120
+Cantidad: 2,$
+
+Numero: uu89
+Cedula: 333
+Codigo: mm8
+Porcentaje: 0.3
+Precio: 150
+Cantidad: 1
+
+Codigo: fgh456
+Porcentaje: 0.2
+Precio: 45
+Cantidad: 2,$
+
+Numero: ff343
+Cedula: 444
+Codigo: fgh456
+Porcentaje: 0.2
+Precio: 45
+Cantidad: 1
+
+Codigo: abc123
+Porcentaje: 0.15
+Precio: 25.5
+Cantidad: 1
+
+Codigo: abc123
+Porcentaje: 0.15
+Precio: 25.5
+Cantidad: 1
+
+Codigo: t87
+Porcentaje: 0.2
+Precio: 50
+Cantidad: 3,$
+
+Numero: ee87
+Cedula: 555
+Codigo: fgh456
+Porcentaje: 0.2
+Precio: 45
+Cantidad: 2,$
+
+Numero: ddr4
+Cedula: 666
+Codigo: abc123
+Porcentaje: 0.15
+Precio: 25.5
+Cantidad: 5,$
+
+Numero: aaa34
+Cedula: 777
+Codigo: fgh456
+Porcentaje: 0.2
+Precio: 45
+Cantidad: 1
+
+Codigo: t87
+Porcentaje: 0.2
+Precio: 50
+Cantidad: 1
+
+Codigo: fgh456
+Porcentaje: 0.2
+Precio: 45
+Cantidad: 1
+
+Codigo: opq12
+Porcentaje: 0.3
+Precio: 380
+Cantidad: 1,$
+
+Numero: wmo9
+Cedula: 111
+Codigo: t87
+Porcentaje: 0.2
+Precio: 50
+Cantidad: 2
+
+Codigo: opq12
+Porcentaje: 0.3
+Precio: 380
+Cantidad: 1,$
+
+Numero: tt4
+Cedula: 888
+Codigo: abc123
+Porcentaje: 0.15
+Precio: 25.5
+Cantidad: 1,$
+
